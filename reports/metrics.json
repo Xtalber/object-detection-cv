@@ -1,0 +1,18 @@
+{
+  "eda": {
+    "n_images": 170,
+    "total_boxes": 423,
+    "avg_boxes_per_image": 2.488
+  },
+  "evaluation": {
+    "best_model": "FasterRCNN_MobileNetV3",
+    "models": {
+      "FasterRCNN_MobileNetV3": {
+        "precision_at_iou50": 0.5294,
+        "recall_at_iou50": 1.0,
+        "f1_at_iou50": 0.6923,
+        "mean_matched_iou": 0.917
+      }
+    }
+  }
+}
